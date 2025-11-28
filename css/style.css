@@ -1,0 +1,798 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#main{
+    width: 1060px;
+    height: auto;
+    margin:5px auto;
+    border: 3px solid rgb(11, 10, 10);
+
+}
+
+#header{
+    
+    height: 190px;
+    width: 100%;
+    border: 3px solid black;
+}
+
+#leftLogo img , #rightLogo img{
+    height: 100%;
+    width: 150px;
+    float: left;
+}
+
+#cTitle{
+    height: 100%;
+    width: 760px;
+    background-color: rgb(179, 99, 232);
+    text-shadow: 1px 1px 20px black;
+    float: left;
+}
+
+#cTitle h1{
+    font-size: 36px;
+    color: rgb(44, 182, 171);
+    text-align: center;
+    margin-top: 5px;
+}
+
+#cTitle h1 a{
+    color: rgb(44, 182, 171);
+}
+
+#cTitle h3{
+    margin: 0px;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin-top: 5px;
+}
+
+#container{
+    width: 1060px;
+    min-height: 82%;
+    border: 3px solid black;
+    
+
+}
+
+#footer{
+    text-align: center;
+    border: 3px solid black;
+    padding-top: 10px;
+    min-height: 30px;
+    background-color: black;
+    color: white;
+}
+
+a{
+    text-decoration: none;
+}
+
+#myForm{
+    width: 80%;
+    height: 550px;
+    background-color: rgb(187, 245, 245);
+    margin: 20px auto;
+    border: 2px solid black;
+    border-radius: 30px;
+    
+}
+
+#myForm form label{
+    display: block;
+    width: 80%;
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: 5px;
+    color:rgb(107, 19, 107);
+    
+}
+
+#myform input[type='text'],input[type='password']{
+    margin-top: 5px;
+    margin-left: 40px;
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 30px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight:400;
+
+
+}
+
+#myform textarea {
+    margin-top: 5px;
+    margin-left: 40px;
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding-left: 20px;
+    font-size: 15px;
+   
+
+
+}
+
+#buttonGrp{
+    text-align: center;
+    margin-top: 5px;
+   
+    
+}
+
+#buttonGrp input[type='submit'],input[type='reset']{
+    
+    width: 100px;
+    height: 40px;
+    background-color: rgb(133, 233, 223);
+    border: 3px solid rgb(153, 38, 153);
+    border-radius: 0px 20px;
+    color: deeppink;
+   
+    
+}
+
+#respond{
+    margin: 5px auto;
+    background-color: rgb(158, 196, 241);
+    color: deeppink;
+    border: 7px solid rgb(38, 33, 33);
+    border-radius: 20px;
+    text-align: center;
+    width: 60%;
+
+
+}
+
+#loginForm{
+    width: 60%;
+    min-height: 250px;
+    background-color: rgb(187, 245, 245);
+    margin: 30px auto;
+    border: 2px solid black;
+    border-radius: 30px;
+    
+}
+
+#loginForm form label{
+    display: block;
+    width: 80%;
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: 20px;
+    color:rgb(107, 19, 107);
+    
+}
+
+#loginForm input[type='text'],input[type='password']{
+    margin-top: 5px;
+    margin-left: 40px;
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 30px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight:400;
+
+
+}
+
+#lbuttonGrp{
+    text-align: center;
+    margin-top: 10px;
+   
+    
+}
+
+#lbuttonGrp input[type='submit'],input[type='reset']{
+    
+    width: 100px;
+    height: 40px;
+    background-color: rgb(133, 233, 223);
+    border: 3px solid rgb(153, 38, 153);
+    border-radius: 0px 20px;
+    color: deeppink;
+   
+    
+}
+
+#respond2{
+    margin: 20px auto;
+    text-align: center;
+    border: 3px solid black;
+    border-radius: 20px;
+    color: blue;
+    background-color: rgb(88, 193, 188);
+    width: 60%;
+}
+
+#adminContainer{
+    background-color: rgb(58, 74, 153);
+    width: 100%;
+    min-height: 72%;
+
+}
+#m{
+    margin-left: 30px;
+}
+
+#leftSection{
+    width: 150px;
+    min-height: 84%;
+    background-color: rgb(67, 41, 108);
+    display: inline-block;
+    vertical-align: top;
+
+}
+#rightSection{
+    width: 804px;
+    min-height: 72%;
+    background-color: rgb(58, 74, 153);
+    display: inline-block;
+    vertical-align: top;
+}
+
+#adminMenu{
+    list-style-type: none;
+    padding-top: 10px;
+    padding-left: 25px;
+    text-align: left;
+    
+    line-height: 30px;
+    color: rgb(184, 172, 80);
+}
+
+#adminMenu li a{
+    color: rgb(194, 137, 52);
+    display: block;
+}
+
+#adminMenu li a:hover{
+    color: rgb(116, 221, 54);
+    display: block;
+}
+#catForm{
+    width: 80%;
+    height: 450px;
+    background-color: rgb(187, 245, 245);
+    margin: 40px auto;
+    border: 2px solid black;
+    border-radius: 30px;
+    position: relative;
+    left: 40px;
+    
+}
+
+#catForm form label{
+    display: block;
+    width: 80%;
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: 10px;
+    color:rgb(107, 19, 107);
+    
+}
+
+#catform input[type='text'],input[type='password'],select{
+    margin-top: 5px;
+    margin-left: 40px;
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 30px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight:400;
+
+
+}
+#catform input[type='file']{
+    margin-top: 5px;
+    margin-left: 25px;
+    width: 80%;
+    border-radius: 20px;
+    height: 30px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight:400;
+
+
+}
+#catform textarea{
+    margin-top: 5px;
+    margin-left: 45px;
+    width: 80%;
+    border-radius: 20px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight:400;
+    border: 2px solid black;
+
+
+
+}
+
+
+
+#prodForm{
+    width: 80%;
+    min-height: 500px;
+    background-color: rgb(187, 245, 245);
+    margin: 10px auto;
+    border: 2px solid black;
+    border-radius: 30px;
+    position: relative;
+    left: 40px;
+    
+}
+
+
+#prodForm form label{
+    display: block;
+    width: 80%;
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: 10px;
+    color:rgb(107, 19, 107);
+    
+}
+
+#prodform input[type='text'],input[type='password'],select{
+    margin-top: 5px;
+    margin-left: 40px;
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 30px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight:400;
+
+
+}
+
+#prodForm textarea{
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight:400;
+    margin-top: 5px;
+    margin-left: 45px;
+
+
+
+}
+#prodform input[type='file']{
+    margin-top: 5px;
+    margin-left: 25px;
+    width: 80%;
+    border-radius: 20px;
+    height: 30px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight:400;
+
+
+}
+
+
+
+#catContainer{
+    width: 80%;
+    height: auto;
+    text-align: left;
+    margin: 30px auto;
+    position: relative;
+    left: 50px;
+    
+}
+
+#category{
+    display: inline-block;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+    text-align: center;
+    width: 200px;
+    height: 200px;
+    border: 4px solid black;
+    border-radius: 15px;
+    background-color: rgb(87, 191, 198);
+    padding-top: 5px;
+
+}
+
+#category img{
+   
+    border-radius: 10px;
+    border-radius: 20px;
+    position: relative;
+    border: 4px solid rgb(99, 31, 144);
+    color: rgb(99, 31, 144);
+
+}
+
+#prodContainer{
+    
+    width: 80%;
+    height: auto;
+    text-align: left;
+    margin: 30px auto;
+    
+    
+
+}
+
+#product{
+    display: inline-block;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+    text-align: center;
+    width: 200px;
+    min-height: 400px;
+    border: 4px solid black;
+    border-radius: 15px;
+    background-color: rgb(87, 191, 198);
+    padding-top: 5px;
+    position: relative;
+    left: 50px;
+    
+
+}
+
+#product img{
+   
+    border-radius: 10px;
+    border-radius: 20px;
+    position: relative;
+    border: 4px solid rgb(99, 31, 144);
+    color: rgb(99, 31, 144);
+
+}
+
+.itemDetail{
+    margin-top: 10px;
+    min-height: 30px;
+    background-color: azure;
+}
+
+#addCart {
+    margin: 20px auto;
+    width: 120px;
+    height: 40px;
+    
+
+    
+}
+#addCart a{
+    color: azure;
+    line-height: 35px;
+    background-color: rgb(51, 154, 99);
+    border: 3px solid black;
+    border-radius: 20px;
+
+    display: block;
+}
+#addCart a:hover{
+    color: rgb(234, 227, 41);
+    line-height: 35px;
+    display: block;
+    background-color: rgb(37, 30, 30);
+    border: 3px solid black;
+    border-radius: 20px;
+}
+
+#buttonGrp2 input[type="submit"]{
+    width: 100px;
+    height: 40px;
+    background-color: rgb(133, 233, 223);
+    border: 3px solid rgb(153, 38, 153);
+    border-radius: 0px 20px;
+    color: deeppink;
+    margin-left: 180px;
+    margin-top: 15px;
+   
+}
+
+#tableContainer{
+    width: 800px;
+    min-height: 400px;
+    position: relative;
+    top: 30px;
+    left: 70px;
+}
+    
+
+
+
+#tableContainer h1{
+    text-align: center;
+}
+#tableContainer table{
+    width: 80%;
+    background-color: bisque;
+    margin: 20px auto;
+    border: 3px solid black;
+    border-collapse:collapse
+    
+
+}
+
+#tableContainer table td,tr,th{
+    padding: 10px;
+    text-align: center;
+    border: 2px solid black;
+
+}
+#tableContainer table tr:hover{
+    background-color: rgb(161, 255, 224);
+}
+
+#amt{
+    text-align: right;
+}
+
+#placeOrder a{
+    background-color: rgb(119, 78, 156);
+    width: 200px;
+    display: block;
+    height: 70px;
+    color: aqua;
+    text-align: center;
+    line-height: 60px;
+    border-radius: 30px;
+    border: 3px solid aquamarine;
+    margin: 15px auto;
+}
+
+#placeOrder a:hover{
+    background-color: rgb(39, 32, 45);
+    width: 200px;
+    display: block;
+    height: 70px;
+    color: rgb(255, 255, 0);
+    text-align: center;
+    line-height: 60px;
+    border-radius: 30px;
+    border: 3px solid aquamarine;
+    margin: 15px auto;
+}
+
+
+
+#loginMsg{
+    width: 80%;
+    height: 30px;
+    background-color: aqua;
+    margin-left:60px;
+    margin-right:auto;
+    margin-top: 10px;
+
+
+
+
+    border: 3px solid whitesmoke;
+    border-radius: 20px;
+    float: left;
+}
+
+#txt{
+    float: left;
+    margin-left: 170px;
+    line-height: 30px;
+}
+
+#icon{
+    float: left;
+    width: 30px;
+    height: 30px;
+}
+
+
+#icon img{
+    width: 100%;
+    height: 100%;
+    margin-left: 30px;
+}
+
+#count{
+    
+    float: left;
+   position: relative;
+   margin-left: 150px;
+   
+   bottom: 17px;
+   right: 80px;
+   
+}
+
+
+
+#offerForm{
+    width: 80%;
+    height: 450px;
+    background-color: rgb(187, 245, 245);
+    margin: 40px auto;
+    border: 2px solid black;
+    border-radius: 30px;
+    position: relative;
+    left: 40px;
+    
+    
+}
+
+#offerForm form label{
+    display: block;
+    width: 80%;
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: 10px;
+    color:rgb(107, 19, 107);
+    
+}
+
+#offerform input[type='text'],input[type='date'],select{
+    margin-top: 5px;
+    margin-left: 40px;
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 30px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight:400;
+}
+
+#sbar{
+    text-align: center;
+    
+}
+#sbar input[type="text"]{
+    margin-top: 20px;
+    width: 350px;
+    height: 30px;
+    padding: 10px;
+    font-size: 20px;
+    background-color: rgb(187, 245, 245);;
+    border: 3px solid rgb(153, 38, 153);
+    position: relative;
+    bottom: 57px;
+}
+#sbar input[type="submit"]{
+        
+    width: 100px;
+    height: 33px;
+    background-color: rgb(133, 233, 223);
+    border: 3px solid rgb(153, 38, 153);
+    border-radius: 0px 20px;
+    color: deeppink;
+    margin-left: 10px;
+    font-size: 18px;
+    position: relative;
+    bottom: 57px;
+    
+}
+
+
+#editForm{
+    width: 80%;
+    height: 535px;
+    background-color: rgb(187, 245, 245);
+    margin: 15px auto;
+    border: 2px solid black;
+    border-radius: 30px;
+    position: relative;
+    left: 40px;
+    
+    
+}
+
+#editForm form label{
+    display: block;
+    width: 80%;
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: 5px;
+    color:rgb(107, 19, 107);
+    
+}
+
+#editForm input[type='text'],input[type='password']{
+    margin-top: 5px;
+    margin-left: 40px;
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 30px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight:400;
+
+
+}
+
+#editForm textarea {
+    margin-top: 5px;
+    margin-left: 40px;
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding-left: 20px;
+    font-size: 15px;
+}
+
+#editAddress label{
+    display: block;
+    width: 80%;
+    font-size: 20px;
+    margin-left: 50px;
+    margin-top: 10px;
+    color:rgb(107, 19, 107);
+}
+
+#editAddress textarea{
+    width: 90%;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight:400;
+    margin-top: 5px;
+    margin-left: 45px;
+}
+
+#editAddress input[type='submit']{
+    width: 200px;
+    font-size: 20px;
+}
+
+#status{
+    width: 100px;
+    margin-left: 5px;
+}
+#btnstatus {
+    margin-top: 5px;
+}
+
+.news{
+    margin-top: 10px;
+}
+
+#paging{
+ max-width: 400px;
+ min-height: 40px;
+ background-color: antiquewhite;
+ text-align: center;
+ position: relative;
+ left: 250px;
+ top: 20px;
+ border-radius: 20px;
+
+
+}
+
+#paging a{
+    display: block;
+    float: left;
+    margin-left: 40px;
+    line-height: 35px;
+    min-width: 30px;
+
+
+}
+
+#paging a:hover{
+    background-color: black;
+    color:gold;
+}
